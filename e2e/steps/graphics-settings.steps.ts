@@ -71,3 +71,7 @@ Then('the description for {string} should be visible', async ({ appPage }, label
   const row = appPage.locator('.setting-row', { has: appPage.locator(`.setting-label:has-text("${label}")`) });
   await expect(row.locator('.setting-description')).toBeVisible();
 });
+
+Then('the Visual subtab should not show any inert sliders', async ({ appPage }) => {
+  await expect(appPage.locator('.graphics-panel .setting-row')).toHaveCount(0);
+});

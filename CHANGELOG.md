@@ -2,6 +2,10 @@
 
 All notable changes to ButterMilk Studio are documented here, newest first.
 
+## 2026-12-04
+
+- **fix:** Removed Visual settings sliders (waveform, reactivity, particles) that were not connected to the renderer; FFT Smoothing now takes effect ([#24](https://github.com/jonahdf/music-visualizer/issues/24))
+
 ## 2026-06-26
 
 - **fix:** Create mode — slider overrides no longer reset per-frame accumulator variables (e.g. wave_r) driven by user equations, eliminating visual mismatch on preset load ([#11](https://github.com/jonahdf/music-visualizer/pull/11))
